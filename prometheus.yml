@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 15s # Tempo que o Prometheus espera para buscar as métricas novamente
+
+scrape_configs:
+  - job_name: 'infraestrutura_local'
+    static_configs:
+      - targets: ['node-exporter:9100'] # Aponta para o container do Node Exporter na mesma rede Docker
